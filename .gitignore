@@ -1,0 +1,14 @@
+.venv/
+.lancedb/
+.factcheckl-cache.db
+.tribunal-cache.db
+.env
+__pycache__/
+*.egg-info/
+*.pyc
+.pytest_cache/
+.ragas_cache/
+dist/
+
+# internal planning doc — keep local, never publish
+PLAN.md
